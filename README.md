@@ -176,7 +176,7 @@ Snare (`snr.js`) is a separate fraud detection product by iovation/TransUnion, n
 
 This is the decode/analysis side of a much deeper PerimeterX research project.
 
-If you're interested in the complete research, full protocol implementation, or commercial API access — reach out:
+If you're interested in the complete research - reach out:
 
 - Discord: **@sardanioss**
 - Email: **sakshamsolanki126@gmail.com**
